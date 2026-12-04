@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi chat</title>
+
+  <link rel="stylesheet" href="chat.css">
+  <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+</head>
+<body>
+
+  <main class="chat">
+    <header class="chat-header">
+      <h1>Mi chat</h1>
+      <span class="status">En vivo</span>
+      <small id="user-badge">Conectada como: ...</small>
+      <button id="change-name-btn" type="button">Cambiar nombre</button>
+    </header>
+
+    <div id="messages">
+    </div>
+
+    <form id="chat-form">
+      <input id="msg-input" type="text" placeholder="Escribe un mensaje..." required>
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <div id="name-modal">
+    <form id="name-form">
+      <h2>Escribe tu nombre</h2>
+      <input id="username-input" type="text" placeholder="Tu nombre" required>
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+
+  <script src="chat.js"></script>
+</body>
+</html>
